@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Fidel Docs - professional English and Amharic document formatting. Get an instant price estimate.">
+<meta name="theme-color" content="#092c75">
+<title>Fidel Docs | Document Services</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+:root{--navy:#092c75;--blue:#123e8a;--gold:#eab308;--gold2:#facc15;--bg:#f4f7fc;--soft:#eff6ff;--ink:#172554;--mut:#5b6b8c;--line:#d9e3f3}
+body{margin:0;font-family:Arial,"Noto Sans Ethiopic",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.wrap{width:min(920px,92%);margin:auto}
+a{color:inherit}
+header.top{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;padding:10px 0}
+.brand{font-weight:800;letter-spacing:1px;text-decoration:none;font-size:1.15rem}.brand b{color:var(--gold2)}
+.bar nav{order:3;width:100%;display:flex;gap:4px;overflow-x:auto;white-space:nowrap}
+.bar nav a{color:#fff;text-decoration:none;font-size:.88rem;padding:6px 10px;border-radius:8px}
+.bar nav a:hover{background:#ffffff22}
+@media(min-width:720px){.bar nav{order:0;width:auto}}
+button,.btn{font:inherit;font-weight:700;border:0;border-radius:9px;padding:12px 20px;cursor:pointer;text-decoration:none;display:inline-block;text-align:center}
+.lang{background:var(--gold2);color:var(--navy);padding:8px 14px}
+.gold{background:var(--gold);color:#1b1500}.blue{background:var(--blue);color:#fff}.ghost{background:#ffffff1a;color:#fff;border:1px solid #ffffff55}
+.hero{background:linear-gradient(160deg,var(--navy),var(--blue));color:#fff;text-align:center;padding:56px 0 48px}
+.hero h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.15;margin:0 0 12px}.hero h1 span{color:var(--gold2)}
+.hero p{max-width:600px;margin:0 auto 22px;color:#dbe7ff}
+.cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.chips span{background:#ffffff1a;border:1px solid #ffffff33;border-radius:99px;padding:5px 12px;font-size:.82rem}
+section{background:#fff;margin:18px auto;padding:26px 22px;border-radius:14px;width:min(920px,94%);box-shadow:0 6px 24px #092c750d}
+h2{color:var(--blue);margin:0 0 6px;font-size:1.5rem}.sub{color:var(--mut);margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.svc{background:var(--soft);border-left:4px solid var(--gold);border-radius:8px;padding:14px;text-align:left;color:var(--ink);font-weight:400;width:100%}
+.svc b{display:block;color:var(--blue);margin-bottom:2px}.svc small{color:var(--mut)}.svc i{display:block;margin-top:8px;font-style:normal;font-weight:700;color:#8a6a00;font-size:.85rem}
+.svc:hover{background:#e0ecff}
+.ba{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line);height:250px;--p:50%;user-select:none}
+.doc{position:absolute;inset:0;padding:20px;background:#fff}
+.doc h4{margin:0 0 8px}.doc p{margin:0 0 7px;font-size:.85rem}
+.bad{font-family:"Courier New",monospace;color:#444}.bad h4{font-size:.8rem;text-decoration:underline}.bad p:nth-child(2){margin-left:22px}.bad p:nth-child(3){font-size:1rem;text-align:right}.bad p:nth-child(4){font-size:.7rem;margin-left:-6px}
+.good{clip-path:inset(0 0 0 var(--p));background:linear-gradient(#fff,#f3f8ff)}.good h4{color:var(--blue);font-size:1.15rem;border-bottom:3px solid var(--gold);padding-bottom:6px}.good p{text-align:justify;line-height:1.7}
+.tagb{position:absolute;top:8px;font-size:.7rem;font-weight:700;padding:3px 9px;border-radius:99px;z-index:2}
+.ba .t1{left:8px;background:#fee2e2;color:#991b1b}.ba .t2{right:8px;background:#dcfce7;color:#166534}
+.line{position:absolute;top:0;bottom:0;left:var(--p);width:3px;background:var(--gold);z-index:3;pointer-events:none}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;z-index:4;cursor:ew-resize;margin:0}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.f{display:flex;flex-direction:column}.f.full{grid-column:1/-1}
+label{font-weight:700;font-size:.86rem;margin-bottom:4px}
+input,select,textarea{font:inherit;padding:11px;border:1px solid #c5d3ea;border-radius:9px;background:#fff;color:var(--ink);width:100%}
+textarea{min-height:70px;resize:vertical}
+.step{display:flex;gap:6px}.step button{padding:0 16px;background:var(--soft);color:var(--blue);font-size:1.3rem}.step input{text-align:center}
+.seg{display:flex;gap:6px;flex-wrap:wrap}.seg label{flex:1;margin:0;font-weight:400}.seg input{display:none}
+.seg span{display:block;text-align:center;border:1px solid #c5d3ea;border-radius:9px;padding:10px 6px;font-size:.86rem;cursor:pointer}
+.seg input:checked+span{background:var(--blue);color:#fff;border-color:var(--blue);font-weight:700}
+.quote{grid-column:1/-1;background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;border-radius:12px;padding:18px;text-align:center}
+.quote small{color:#cfe0ff;display:block}.quote .big{font-size:2rem;font-weight:800;color:var(--gold2);line-height:1.2;margin:4px 0}
+.send{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;grid-column:1/-1}
+.wa{background:#16a34a;color:#fff}.tg{background:#2481cc;color:#fff}.em{background:var(--blue);color:#fff}.cp{background:var(--soft);color:var(--blue)}
+.hint{font-size:.82rem;color:var(--mut);grid-column:1/-1;margin:0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.st{background:var(--soft);border-radius:10px;padding:14px}.st b{color:var(--gold);font-size:1.5rem;display:block}
+details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:8px 0}
+summary{cursor:pointer;font-weight:700;color:var(--blue)}details p{margin:8px 0 0;color:var(--mut)}
+footer{background:var(--navy);color:#fff;text-align:center;padding:26px 14px 90px;margin-top:24px}
+.fab{position:fixed;right:14px;bottom:14px;background:#16a34a;color:#fff;border-radius:99px;padding:13px 18px;font-weight:700;text-decoration:none;box-shadow:0 6px 18px #0004;z-index:20}
+@media(max-width:560px){.form{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap bar">
+<a class="brand" href="#home">FIDEL <b>DOCS</b></a>
+<nav>
+<a href="#services" data-en="Services" data-am="አገልግሎቶች">Services</a>
+<a href="#demo" data-en="Before &amp; After" data-am="ከዚህ በፊት እና በኋላ">Before &amp; After</a>
+<a href="#order" data-en="Get a price" data-am="ዋጋ ያሰሉ">Get a price</a>
+<a href="#faq" data-en="FAQ" data-am="ጥያቄዎች">FAQ</a>
+<a href="#contact" data-en="Contact" data-am="ያግኙን">Contact</a>
+</nav>
+<button class="lang" id="lang" type="button">አማርኛ</button>
+</div></header>
+
+<div class="hero" id="home"><div class="wrap">
+<h1 data-en="Professional Documents, <span>Perfect Presentation.</span>" data-am="ሙያዊ ሰነዶች፣ <span>ፍጹም አቀራረብ።</span>" data-html="1">Professional Documents, <span>Perfect Presentation.</span></h1>
+<p data-en="English and Amharic document formatting. Pick a service, see your price in seconds, and send your request in one tap." data-am="የእንግሊዝኛና አማርኛ ሰነድ ቅርጸት። አገልግሎት ይምረጡ፣ ዋጋውን በሰከንዶች ይወቁ፣ ጥያቄዎን በአንድ ንክኪ ይላኩ።">English and Amharic document formatting. Pick a service, see your price in seconds, and send your request in one tap.</p>
+<div class="cta"><a class="btn gold" href="#order" data-en="Get instant price" data-am="ወዲያውኑ ዋጋ ይወቁ">Get instant price</a><a class="btn ghost" href="#demo" data-en="See the difference" data-am="ልዩነቱን ይመልከቱ">See the difference</a></div>
+<div class="chips"><span>English + አማርኛ</span><span data-en="Price in 30 seconds" data-am="በ30 ሰከንድ ዋጋ">Price in 30 seconds</span><span data-en="Quote before work starts" data-am="ከሥራ በፊት ዋጋ ማረጋገጫ">Quote before work starts</span></div>
+</div></div>
+
+<section id="services">
+<h2 data-en="Our Services | አገልግሎቶቻችን" data-am="አገልግሎቶቻችን | Our Services">Our Services | አገልግሎቶቻችን</h2>
+<p class="sub" data-en="Tap a service to start your request. The price calculator opens automatically." data-am="አገልግሎት ይንኩ። የዋጋ ማስያው በራስ-ሰር ይከፈታል።">Tap a service to start your request. The price calculator opens automatically.</p>
+<div class="grid">
+<button class="svc" data-svc="format"><b data-en="Document Formatting" data-am="የሰነድ ቅርጸት">Document Formatting</b><small data-en="Margins, headings, spacing, page numbers" data-am="ህዳግ፣ ርዕሶች፣ ክፍተት፣ የገጽ ቁጥር">Margins, headings, spacing, page numbers</small><i data-en="Get price →" data-am="ዋጋ ይወቁ →">Get price →</i></button>
+<button class="svc" data-svc="cv"><b data-en="CV &amp; Resume Design" data-am="ሲቪ ዲዛይን">CV &amp; Resume Design</b><small data-en="Clean, modern, ready to send" data-am="ንጹህ፣ ዘመናዊ፣ ለመላክ ዝግጁ">Clean, modern, ready to send</small><i data-en="Get price →" data-am="ዋጋ ይወቁ →">Get price →</i></button>
+<button class="svc" data-svc="academic"><b data-en="Academic Reports" data-am="የትምህርት ሪፖርቶች">Academic Reports</b><small data-en="Cover page, contents, references" data-am="ሽፋን፣ ማውጫ፣ ማጣቀሻ">Cover page, contents, references</small><i data-en="Get price →" data-am="ዋጋ ይወቁ →">Get price →</i></button>
+<button class="svc" data-svc="bilingual"><b data-en="English–Amharic Documents" data-am="እንግሊዝኛ–አማርኛ ሰነዶች">English–Amharic Documents</b><small data-en="Bilingual layout, Ethiopic text" data-am="ሁለት ቋንቋ አቀማመጥ">Bilingual layout, Ethiopic text</small><i data-en="Get price →" data-am="ዋጋ ይወቁ →">Get price →</i></button>
+<button class="svc" data-svc="convert"><b data-en="PDF &amp; Word Formatting" data-am="PDF እና Word ቅርጸት">PDF &amp; Word Formatting</b><small data-en="Convert, clean up and fix files" data-am="መቀየር፣ ማጽዳት፣ ማስተካከል">Convert, clean up and fix files</small><i data-en="Get price →" data-am="ዋጋ ይወቁ →">Get price →</i></button>
+<button class="svc" data-svc="typing"><b data-en="Typing &amp; Organization" data-am="ትየባና አደረጃጀት">Typing &amp; Organization</b><small data-en="From handwriting or scans" data-am="ከእጅ ጽሑፍ ወይም ስካን">From handwriting or scans</small><i data-en="Get price →" data-am="ዋጋ ይወቁ →">Get price →</i></button>
+</div>
+</section>
+
+<section id="demo">
+<h2 data-en="See the difference" data-am="ልዩነቱን ይመልከቱ">See the difference</h2>
+<p class="sub" data-en="Drag the slider: messy document on the left, Fidel Docs result on the right." data-am="ተንሸራታቹን ይጎትቱ፡ ግራ የተዘበራረቀ፣ ቀኝ የፊደል ዶክስ ውጤት።">Drag the slider: messy document on the left, Fidel Docs result on the right.</p>
+<div class="ba" id="ba">
+<span class="tagb t1" data-en="BEFORE" data-am="በፊት">BEFORE</span><span class="tagb t2" data-en="AFTER" data-am="በኋላ">AFTER</span>
+<div class="doc bad"><h4>annual report 2026</h4><p>the company grew this year and we are happy about results</p><p>Sales went up. Customers more.</p><p>contact us   for   more</p></div>
+<div class="doc good"><h4>Annual Report 2026</h4><p>The company grew steadily this year, and we are proud of the results.</p><p>Sales increased and our customer base expanded.</p><p>Contact us for more information.</p></div>
+<div class="line"></div>
+<input type="range" id="slide" min="5" max="95" value="50" aria-label="Before and after slider">
+</div>
+</section>
+
+<section id="order">
+<h2 data-en="Smart Request Builder" data-am="ብልህ የጥያቄ ማዘጋጃ">Smart Request Builder</h2>
+<p class="sub" data-en="Choose what you need. Get an instant estimate and a ready-made message to send us." data-am="የሚፈልጉትን ይምረጡ። ወዲያውኑ ግምት እና ለመላክ ዝግጁ መልዕክት ያግኙ።">Choose what you need. Get an instant estimate and a ready-made message to send us.</p>
+<div class="form">
+<div class="f"><label for="svc" data-en="Service" data-am="አገልግሎት">Service</label><select id="svc"></select></div>
+<div class="f"><label for="pages" data-en="Number of pages" data-am="የገጾች ብዛት">Number of pages</label><div class="step"><button type="button" id="minus" aria-label="Less">−</button><input id="pages" type="number" min="1" max="500" value="5" inputmode="numeric"><button type="button" id="plus" aria-label="More">+</button></div></div>
+<div class="f full"><label data-en="Language" data-am="ቋንቋ">Language</label><div class="seg" id="lg">
+<label><input type="radio" name="lg" value="1" checked><span>English</span></label>
+<label><input type="radio" name="lg" value="1.15"><span>አማርኛ</span></label>
+<label><input type="radio" name="lg" value="1.3"><span data-en="Both" data-am="ሁለቱም">Both</span></label></div></div>
+<div class="f full"><label data-en="How fast?" data-am="ምን ያህል ፈጣን?">How fast?</label><div class="seg" id="sp">
+<label><input type="radio" name="sp" value="1" checked><span data-en="Standard" data-am="መደበኛ">Standard</span></label>
+<label><input type="radio" name="sp" value="1.3"><span data-en="Fast 24h" data-am="ፈጣን 24ሰ">Fast 24h</span></label>
+<label><input type="radio" name="sp" value="1.6"><span data-en="Same day" data-am="ዛሬ">Same day</span></label></div></div>
+<div class="f"><label for="nm" data-en="Your name" data-am="ስምዎ">Your name</label><input id="nm" autocomplete="name"></div>
+<div class="f"><label for="ct" data-en="Phone or email" data-am="ስልክ ወይም ኢሜይል">Phone or email</label><input id="ct" autocomplete="tel"></div>
+<div class="f full"><label for="nt" data-en="Notes (optional)" data-am="ማስታወሻ (አማራጭ)">Notes (optional)</label><textarea id="nt" placeholder="Deadline, special instructions..."></textarea></div>
+<div class="quote"><small data-en="Estimated price" data-am="የተገመተ ዋጋ">Estimated price</small><div class="big" id="price">-</div><small id="eta"></small></div>
+<div class="f full"><label for="msg" data-en="Your message (you can edit it)" data-am="መልዕክትዎ (ማስተካከል ይችላሉ)">Your message (you can edit it)</label><textarea id="msg" style="min-height:150px"></textarea></div>
+<div class="send">
+<button class="wa" type="button" id="bwa">WhatsApp</button>
+<button class="tg" type="button" id="btg">Telegram</button>
+<button class="em" type="button" id="bem">Email</button>
+<button class="cp" type="button" id="bcp" data-en="Copy" data-am="ቅዳ">Copy</button></div>
+<p class="hint" id="status" aria-live="polite" data-en="This is an estimate. The final price is confirmed with you before any work begins." data-am="ይህ ግምት ነው። የመጨረሻ ዋጋ ሥራ ከመጀመሩ በፊት ይረጋገጣል።">This is an estimate. The final price is confirmed with you before any work begins.</p>
+</div>
+</section>
+
+<section id="how">
+<h2 data-en="How it works" data-am="እንዴት ይሰራል?">How it works</h2>
+<div class="steps">
+<div class="st"><b>1</b><span data-en="Pick a service and see your price." data-am="አገልግሎት ይምረጡ፣ ዋጋ ይወቁ።">Pick a service and see your price.</span></div>
+<div class="st"><b>2</b><span data-en="Send the ready message on WhatsApp, Telegram or email." data-am="መልዕክቱን በWhatsApp፣ Telegram ወይም ኢሜይል ይላኩ።">Send the ready message on WhatsApp, Telegram or email.</span></div>
+<div class="st"><b>3</b><span data-en="We confirm the price, then format your document." data-am="ዋጋውን አረጋግጠን ሰነድዎን እናስተካክላለን።">We confirm the price, then format your document.</span></div>
+</div>
+</section>
+
+<section id="about">
+<h2 data-en="About Us" data-am="ስለ እኛ">About Us</h2>
+<p data-en="We help customers create clear, organized and professional documents in English and Amharic." data-am="ደንበኞች በእንግሊዝኛና በአማርኛ ግልጽ፣ የተደራጁና ሙያዊ ሰነዶችን እንዲያዘጋጁ እንረዳለን።">We help customers create clear, organized and professional documents in English and Amharic.</p>
+<p>እንኳን ወደ ፊደል ዶክስ በደህና መጡ!</p>
+</section>
+
+<section id="faq">
+<h2 data-en="Common questions" data-am="የተለመዱ ጥያቄዎች">Common questions</h2>
+<details><summary data-en="What should I send you?" data-am="ምን ልላክ?">What should I send you?</summary><p data-en="Send your file (Word, PDF or photo) after we agree on the price, plus any rules from your school or company." data-am="ዋጋ ከተስማማን በኋላ ፋይልዎን (Word፣ PDF ወይም ፎቶ) እና የትምህርት ቤት ወይም ድርጅት መመሪያ ይላኩ።">Send your file (Word, PDF or photo) after we agree on the price, plus any rules from your school or company.</p></details>
+<details><summary data-en="Is the price final?" data-am="ዋጋው የመጨረሻ ነው?">Is the price final?</summary><p data-en="The calculator gives an estimate. We confirm the exact price before starting." data-am="ማስያው ግምት ይሰጣል። ከመጀመራችን በፊት ትክክለኛውን ዋጋ እናረጋግጣለን።">The calculator gives an estimate. We confirm the exact price before starting.</p></details>
+<details><summary data-en="Can you work in Amharic?" data-am="በአማርኛ መሥራት ይችላሉ?">Can you work in Amharic?</summary><p data-en="Yes. We handle Amharic, English and mixed documents with correct Ethiopic text." data-am="አዎ። አማርኛ፣ እንግሊዝኛና የተቀላቀሉ ሰነዶችን በትክክለኛ ፊደል እንይዛለን።">Yes. We handle Amharic, English and mixed documents with correct Ethiopic text.</p></details>
+</section>
+
+<section id="contact">
+<h2 data-en="Contact Us" data-am="ያግኙን">Contact Us</h2>
+<p data-en="Request a document formatting service." data-am="የሰነድ ቅርጸት አገልግሎት ይጠይቁ።">Request a document formatting service.</p>
+<p>Email: <span id="mail">YOUR-EMAIL-HERE</span></p>
+<a class="btn blue" id="mailbtn" href="mailto:YOUR-EMAIL-HERE" data-en="Contact by Email" data-am="በኢሜይል ያግኙን">Contact by Email</a>
+</section>
+
+<footer><b>FIDEL DOCS</b><br>© <span id="yr"></span> Fidel Docs</footer>
+<a class="fab" id="fab" href="#order" target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+/* ====== EDIT YOUR DETAILS HERE ====== */
+const CFG={
+ whatsapp:"2519XXXXXXXX",      /* number with country code, no + or spaces */
+ telegram:"YOUR_USERNAME",     /* Telegram username without @ */
+ email:"YOUR-EMAIL-HERE",
+ cur:"ETB",
+ /* base = starting price, page = price per page */
+ prices:{
+  format:{n:"Document Formatting",base:150,page:20},
+  cv:{n:"CV & Resume Design",base:250,page:0},
+  academic:{n:"Academic Report",base:300,page:25},
+  bilingual:{n:"English-Amharic Document",base:250,page:30},
+  convert:{n:"PDF & Word Formatting",base:120,page:15},
+  typing:{n:"Typing & Organization",base:100,page:35}
+ }
+};
+/* ==================================== */
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+let lang='en';
+const ref='FD-'+Date.now().toString(36).slice(-5).toUpperCase();
+const sel=$('#svc');
+for(const k in CFG.prices){const o=document.createElement('option');o.value=k;o.textContent=CFG.prices[k].n;sel.appendChild(o);}
+const rd=n=>document.querySelector('input[name='+n+']:checked');
+const lgN={1:'English',1.15:'Amharic',1.3:'English + Amharic'},spN={1:'Standard (2-3 days)',1.3:'Fast (24 hours)',1.6:'Same day'};
+function calc(){
+ const p=CFG.prices[sel.value],pg=Math.max(1,Math.min(500,+$('#pages').value||1));
+ const lm=+rd('lg').value,sm=+rd('sp').value;
+ const lo=Math.round((p.base+p.page*pg)*lm*sm/10)*10,hi=Math.round(lo*1.2/10)*10;
+ $('#price').textContent=CFG.cur+' '+lo+' - '+hi;
+ $('#eta').textContent=sm==1?(lang=='en'?'Ready in about 2-3 days':'በ2-3 ቀን ዝግጁ'):sm==1.3?(lang=='en'?'Ready within 24 hours':'በ24 ሰዓት ውስጥ ዝግጁ'):(lang=='en'?'Same day (subject to availability)':'ዛሬ (እንደ ሥራ ብዛት)');
+ $('#msg').value=`Hello Fidel Docs,\nI would like a quote.\n\nRef: ${ref}\nName: ${$('#nm').value||'-'}\nContact: ${$('#ct').value||'-'}\nService: ${p.n}\nPages: ${pg}\nLanguage: ${lgN[lm]}\nSpeed: ${spN[sm]}\nEstimate: ${CFG.cur} ${lo} - ${hi}\nNotes: ${$('#nt').value||'-'}`;
+}
+$$('#order input,#order select,#order textarea:not(#msg)').forEach(e=>e.addEventListener('input',()=>{calc();try{localStorage.setItem('fd',JSON.stringify({n:$('#nm').value,c:$('#ct').value}))}catch(x){}}));
+$('#minus').onclick=()=>{$('#pages').value=Math.max(1,(+$('#pages').value||1)-1);calc()};
+$('#plus').onclick=()=>{$('#pages').value=Math.min(500,(+$('#pages').value||1)+1);calc()};
+$$('.svc').forEach(b=>b.onclick=()=>{sel.value=b.dataset.svc;calc();$('#order').scrollIntoView({behavior:'smooth'});});
+try{const s=JSON.parse(localStorage.getItem('fd')||'{}');$('#nm').value=s.n||'';$('#ct').value=s.c||'';}catch(x){}
+const st=t=>{$('#status').textContent=t};
+const unset=v=>/X{3}|YOUR/.test(v);
+$('#bwa').onclick=()=>{if(unset(CFG.whatsapp))return st('Add your WhatsApp number in CFG at the top of the script.');window.open('https://wa.me/'+CFG.whatsapp+'?text='+encodeURIComponent($('#msg').value),'_blank')};
+$('#btg').onclick=async()=>{if(unset(CFG.telegram))return st('Add your Telegram username in CFG at the top of the script.');try{await navigator.clipboard.writeText($('#msg').value)}catch(x){}st(lang=='en'?'Message copied. Paste it in Telegram.':'መልዕክቱ ተቅድቷል። በTelegram ይለጥፉት።');window.open('https://t.me/'+CFG.telegram,'_blank')};
+$('#bem').onclick=()=>{if(unset(CFG.email))return st('Add your email in CFG at the top of the script.');location.href='mailto:'+CFG.email+'?subject='+encodeURIComponent('Quote request '+ref)+'&body='+encodeURIComponent($('#msg').value)};
+$('#bcp').onclick=async()=>{try{await navigator.clipboard.writeText($('#msg').value);st(lang=='en'?'Message copied.':'መልዕክቱ ተቅድቷል።')}catch(x){$('#msg').select();st(lang=='en'?'Select and copy the message.':'መልዕክቱን ይምረጡና ይቅዱ።')}};
+if(!unset(CFG.whatsapp))$('#fab').href='https://wa.me/'+CFG.whatsapp+'?text='+encodeURIComponent('Hello Fidel Docs, I need help with a document.');
+if(!unset(CFG.email)){$('#mail').textContent=CFG.email;$('#mailbtn').href='mailto:'+CFG.email}
+$('#slide').oninput=e=>$('#ba').style.setProperty('--p',e.target.value+'%');
+$('#yr').textContent=new Date().getFullYear();
+$('#lang').onclick=()=>{
+ lang=lang=='en'?'am':'en';document.documentElement.lang=lang;
+ $$('[data-en]').forEach(el=>{const v=el.dataset[lang];el.dataset.html?el.innerHTML=v:el.innerHTML=v});
+ $('#lang').textContent=lang=='en'?'አማርኛ':'English';calc();
+};
+calc();
+</script>
+</body>
+</html>
