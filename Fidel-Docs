@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Fidel Docs — professional English and Amharic document formatting services.">
+<meta name="theme-color" content="#123b72">
+<title>Fidel Docs | Document Formatting</title>
+<style>
+:root{--navy:#123b72;--blue:#2463b5;--sky:#eaf2ff;--ink:#18243a;--muted:#65738a;--line:#dce5f1;--white:#fff;--bg:#f7f9fc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,"Noto Sans Ethiopic",sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--navy);font-size:1.2rem}.logo{width:38px;height:38px;border-radius:12px;background:var(--navy);color:white;display:grid;place-items:center;font-weight:900}
+nav{display:flex;align-items:center;gap:22px;font-size:.94rem;color:#34445e}nav a:hover{color:var(--blue)}.actions{display:flex;gap:9px;align-items:center}
+button,.btn{border:0;border-radius:10px;padding:11px 16px;font-weight:700;cursor:pointer;font-size:.92rem}.lang{background:var(--sky);color:var(--navy)}.primary{background:var(--blue);color:white;display:inline-block}.secondary{background:white;color:var(--navy);border:1px solid var(--line);display:inline-block}
+.hero{padding:82px 0 70px;background:linear-gradient(135deg,#edf4ff 0%,#fff 65%)}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:40px}.eyebrow{display:inline-block;background:#dceaff;color:var(--navy);padding:6px 11px;border-radius:99px;font-size:.82rem;font-weight:700}
+h1{font-size:clamp(2.4rem,5vw,4.3rem);line-height:1.08;color:var(--navy);margin:18px 0}.lead{font-size:1.12rem;color:var(--muted);max-width:620px}.hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.preview{background:white;border:1px solid var(--line);padding:24px;border-radius:20px;box-shadow:0 20px 50px #123b7215;transform:rotate(1deg)}.paper{border:1px solid #e3e9f1;border-radius:9px;padding:24px;min-height:280px}.paper .line{height:8px;background:#e7edf5;border-radius:8px;margin:12px 0}.paper .line.short{width:55%}.paper h3{color:var(--navy);margin:0 0 8px}.tag{display:inline-block;background:#edf4ff;color:var(--blue);padding:5px 9px;border-radius:6px;font-size:.75rem;font-weight:700}
+section{padding:70px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 34px}.section-head h2{color:var(--navy);font-size:2rem;margin:0 0 8px}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:23px}.ico{width:44px;height:44px;border-radius:12px;background:var(--sky);display:grid;place-items:center;font-size:1.35rem}.card h3{color:var(--navy);margin:15px 0 7px}.card p{color:var(--muted);margin:0}
+.about{background:#fff}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}.about h2{font-size:2rem;color:var(--navy);line-height:1.2}.check{padding:0;list-style:none}.check li{margin:12px 0}.check li:before{content:"✓";color:#16835d;font-weight:900;margin-right:10px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:22px;background:white;border:1px solid var(--line);border-radius:14px}.num{font-weight:900;color:var(--blue);font-size:1.3rem}
+.portfolio{background:#fff}.sample{background:linear-gradient(145deg,#edf4ff,#fff);border:1px solid var(--line);border-radius:14px;padding:22px;min-height:160px}.sample strong{display:block;color:var(--navy);font-size:1.1rem;margin:12px 0 4px}
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:25px}.contact-panel,.form-panel{background:white;border:1px solid var(--line);border-radius:16px;padding:25px}.contact-panel h3{color:var(--navy)}.field{margin:13px 0}.field label{display:block;font-weight:700;font-size:.9rem;margin-bottom:6px}.field input,.field textarea,.field select{width:100%;padding:12px;border:1px solid #cfd9e7;border-radius:9px;font:inherit;background:white;color:var(--ink)}.field textarea{min-height:110px;resize:vertical}.hint{font-size:.82rem;color:var(--muted)}
+footer{background:#0e2c55;color:#dce8f8;padding:28px 0;text-align:center}.footer-small{font-size:.85rem;color:#b9cce5}
+@media(max-width:800px){nav{display:none}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:58px 0}.cards,.steps{grid-template-columns:1fr 1fr}.preview{max-width:520px}}
+@media(max-width:520px){.cards,.steps{grid-template-columns:1fr}.nav{height:64px}.hero-buttons .btn{width:100%;text-align:center}.actions{margin-left:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="logo">F</span><span>Fidel Docs</span></a>
+<nav><a href="#services" data-en="Services" data-am="አገልግሎቶች">Services</a><a href="#about" data-en="About" data-am="ስለ እኛ">About</a><a href="#portfolio" data-en="Portfolio" data-am="ሥራዎች">Portfolio</a><a href="#contact" data-en="Contact" data-am="ያግኙን">Contact</a></nav>
+<div class="actions"><button class="lang" id="langBtn" type="button">አማርኛ</button><a class="btn primary" href="#contact" data-en="Get a quote" data-am="ዋጋ ይጠይቁ">Get a quote</a></div>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><span class="eyebrow" data-en="ENGLISH • AMHARIC • DOCUMENTS" data-am="እንግሊዝኛ • አማርኛ • ሰነዶች">ENGLISH • AMHARIC • DOCUMENTS</span>
+<h1 data-en="Your documents, clear and professional." data-am="ሰነዶችዎ ግልጽና ሙያዊ እንዲሆኑ።">Your documents, clear and professional.</h1>
+<p class="lead" data-en="Fidel Docs helps individuals, students and businesses present their documents with clean layouts, consistent formatting and careful attention to detail." data-am="ፊደል ዶክስ ለግለሰቦች፣ ለተማሪዎችና ለድርጅቶች ሰነዶቻቸውን በንጹህ አቀማመጥ፣ በተመጣጣኝ ቅርጸትና በጥንቃቄ እንዲያቀርቡ ይረዳል።">Fidel Docs helps individuals, students and businesses present their documents with clean layouts, consistent formatting and careful attention to detail.</p>
+<div class="hero-buttons"><a class="btn primary" href="#contact" data-en="Start your request" data-am="ጥያቄዎን ይጀምሩ">Start your request</a><a class="btn secondary" href="#services" data-en="Explore services" data-am="አገልግሎቶችን ይመልከቱ">Explore services</a></div></div>
+<div class="preview" aria-label="Document preview"><div class="paper"><span class="tag">FIDEL DOCS</span><h3 data-en="Professional Document" data-am="ሙያዊ ሰነድ">Professional Document</h3><div class="line short"></div><div class="line"></div><div class="line"></div><div class="line short"></div><br><div class="line"></div><div class="line"></div><div class="line short"></div><div class="line"></div></div></div>
+</div></section>
+<section id="services"><div class="wrap"><div class="section-head"><h2 data-en="Our services" data-am="አገልግሎቶቻችን">Our services</h2><p data-en="Practical document support in English and Amharic." data-am="በእንግሊዝኛና በአማርኛ ተግባራዊ የሰነድ ድጋፍ።">Practical document support in English and Amharic.</p></div>
+<div class="cards">
+<article class="card"><div class="ico">📄</div><h3 data-en="Document formatting" data-am="የሰነድ ቅርጸት ማስተካከል">Document formatting</h3><p data-en="Clean page layout, margins, headings, spacing, page numbers and consistent styles." data-am="የገጽ አቀማመጥ፣ ህዳግ፣ ርዕሶች፣ ክፍተት፣ የገጽ ቁጥርና ተመጣጣኝ ቅርጸት።">Clean page layout, margins, headings, spacing, page numbers and consistent styles.</p></article>
+<article class="card"><div class="ico">📝</div><h3 data-en="CVs and reports" data-am="ሲቪና ሪፖርቶች">CVs and reports</h3><p data-en="Well-organized CVs, letters, school assignments, reports and business documents." data-am="በጥሩ ሁኔታ የተደራጁ ሲቪዎች፣ ደብዳቤዎች፣ የትምህርት ሥራዎች፣ ሪፖርቶችና የንግድ ሰነዶች።">Well-organized CVs, letters, school assignments, reports and business documents.</p></article>
+<article class="card"><div class="ico">🔤</div><h3 data-en="English and Amharic" data-am="እንግሊዝኛና አማርኛ">English and Amharic</h3><p data-en="Bilingual document layout and careful handling of Ethiopic and Latin text." data-am="የሁለት ቋንቋ ሰነድ አቀማመጥ፣ የግዕዝና የላቲን ፊደላትን በጥንቃቄ ማስተናገድ።">Bilingual document layout and careful handling of Ethiopic and Latin text.</p></article>
+</div></div></section>
+<section class="about" id="about"><div class="wrap about-grid"><div><span class="eyebrow" data-en="ABOUT FIDEL DOCS" data-am="ስለ ፊደል ዶክስ">ABOUT FIDEL DOCS</span><h2 data-en="Good presentation makes your work easier to understand." data-am="ጥሩ አቀራረብ ሥራዎን ለመረዳት ቀላል ያደርገዋል።">Good presentation makes your work easier to understand.</h2><p data-en="We focus on readability, neat structure and reliable communication. Tell us what document you have and what result you need." data-am="በቀላል ንባብ፣ በንጹህ አደረጃጀትና በጥሩ ግንኙነት ላይ እናተኩራለን። ያለዎትን ሰነድና የሚፈልጉትን ውጤት ይንገሩን።">We focus on readability, neat structure and reliable communication. Tell us what document you have and what result you need.</p></div>
+<ul class="check"><li data-en="English and Amharic support" data-am="የእንግሊዝኛና አማርኛ ድጋፍ">English and Amharic support</li><li data-en="Simple, professional layouts" data-am="ቀላልና ሙያዊ አቀማመጥ">Simple, professional layouts</li><li data-en="Careful formatting and review" data-am="ጥንቃቄ የተሞላበት ቅርጸትና ክለሳ">Careful formatting and review</li><li data-en="Clear quote before work begins" data-am="ሥራ ከመጀመሩ በፊት ግልጽ የዋጋ ግምት">Clear quote before work begins</li></ul>
+</div></section>
+<section><div class="wrap"><div class="section-head"><h2 data-en="How it works" data-am="እንዴት ይሰራል?">How it works</h2><p data-en="A simple process from request to finished document." data-am="ከጥያቄ እስከ የተጠናቀቀ ሰነድ ቀላል ሂደት።">A simple process from request to finished document.</p></div><div class="steps">
+<div class="step"><div class="num">01</div><h3 data-en="Send your request" data-am="ጥያቄዎን ይላኩ">Send your request</h3><p data-en="Describe your document and the service you need." data-am="ሰነዱንና የሚፈልጉትን አገልግሎት ይግለጹ።">Describe your document and the service you need.</p></div>
+<div class="step"><div class="num">02</div><h3 data-en="Confirm details" data-am="ዝርዝሩን ያረጋግጡ">Confirm details</h3><p data-en="Agree on the scope, price and delivery time before work starts." data-am="ሥራው ከመጀመሩ በፊት የሥራውን ወሰን፣ ዋጋና የማስረከቢያ ጊዜ ያረጋግጡ።">Agree on the scope, price and delivery time before work starts.</p></div>
+<div class="step"><div class="num">03</div><h3 data-en="Receive your document" data-am="ሰነድዎን ይቀበሉ">Receive your document</h3><p data-en="Review the formatted result and request any agreed corrections." data-am="የተስተካከለውን ውጤት ይመልከቱና የተስማሙበትን ማስተካከያ ይጠይቁ።">Review the formatted result and request any agreed corrections.</p></div>
+</div></div></section>
+<section class="portfolio" id="portfolio"><div class="wrap"><div class="section-head"><h2 data-en="Sample work" data-am="የሥራ ናሙናዎች">Sample work</h2><p data-en="Examples of document types we can help format. Replace these with real samples when you have permission to share them." data-am="ልናስተካክላቸው የምንችላቸው የሰነድ ዓይነቶች። ለማጋራት ፈቃድ ሲኖርዎት በእውነተኛ ናሙናዎች ይተኩ።">Examples of document types we can help format. Replace these with real samples when you have permission to share them.</p></div><div class="cards">
+<div class="sample">📑<strong data-en="Academic report" data-am="የትምህርት ሪፖርት">Academic report</strong><span class="hint" data-en="Headings • page numbers • references" data-am="ርዕሶች • የገጽ ቁጥሮች • ማጣቀሻዎች">Headings • page numbers • references</span></div>
+<div class="sample">📃<strong data-en="Professional CV" data-am="ሙያዊ ሲቪ">Professional CV</strong><span class="hint" data-en="Clear sections • consistent spacing" data-am="ግልጽ ክፍሎች • ተመጣጣኝ ክፍተት">Clear sections • consistent spacing</span></div>
+<div class="sample">📘<strong data-en="Bilingual document" data-am="ሁለት ቋንቋ ያለው ሰነድ">Bilingual document</strong><span class="hint" data-en="English and Amharic layout" data-am="የእንግሊዝኛና አማርኛ አቀማመጥ">English and Amharic layout</span></div>
+</div></div></section>
+<section id="contact"><div class="wrap"><div class="section-head"><h2 data-en="Request a service" data-am="አገልግሎት ይጠይቁ">Request a service</h2><p data-en="Complete the form to prepare a message about your document." data-am="ስለ ሰነድዎ መልዕክት ለማዘጋጀት ቅጹን ይሙሉ።">Complete the form to prepare a message about your document.</p></div>
+<div class="contact-grid"><div class="contact-panel"><h3 data-en="Let's discuss your document." data-am="ስለ ሰነድዎ እንወያይ።">Let's discuss your document.</h3><p data-en="Use the request form and copy your message. You can then send it through your preferred contact app." data-am="የጥያቄ ቅጹን ይጠቀሙና መልዕክትዎን ይቅዱ። ከዚያ በመረጡት የግንኙነት መተግበሪያ ይላኩት።">Use the request form and copy your message. You can then send it through your preferred contact app.</p><p><strong>Fidel Docs</strong><br><span class="hint" data-en="English & Amharic document formatting" data-am="የእንግሊዝኛና አማርኛ ሰነድ ቅርጸት ማስተካከል">English & Amharic document formatting</span></p></div>
+<form class="form-panel" id="requestForm"><div class="field"><label for="name" data-en="Your name" data-am="ስምዎ">Your name</label><input id="name" required placeholder="Name"></div>
+<div class="field"><label for="email" data-en="Email or phone (optional)" data-am="ኢሜይል ወይም ስልክ (አማራጭ)">Email or phone (optional)</label><input id="email" placeholder="Your contact"></div>
+<div class="field"><label for="service" data-en="Service needed" data-am="የሚፈለገው አገልግሎት">Service needed</label><select id="service"><option>Document formatting</option><option>CV or report</option><option>English-Amharic layout</option><option>Other</option></select></div>
+<div class="field"><label for="details" data-en="Tell us about your document" data-am="ስለ ሰነድዎ ይንገሩን">Tell us about your document</label><textarea id="details" required placeholder="Document type, number of pages, deadline, and any special instructions..."></textarea></div>
+<button class="btn primary" type="submit" data-en="Prepare message" data-am="መልዕክት አዘጋጅ">Prepare message</button><p class="hint" id="formStatus" aria-live="polite">This form prepares and copies a message; it does not submit data to a server.</p>
+</form></div></div></section>
+</main>
+<footer><div class="wrap"><strong>Fidel Docs</strong><div class="footer-small" data-en="Professional document formatting • English & Amharic" data-am="ሙያዊ የሰነድ ቅርጸት • እንግሊዝኛና አማርኛ">Professional document formatting • English & Amharic</div><div class="footer-small">© <span id="year"></span> Fidel Docs</div></div></footer>
+<script>
+const langBtn=document.getElementById('langBtn');let lang='en';
+function setLang(next){lang=next;document.documentElement.lang=lang;document.querySelectorAll('[data-en]').forEach(el=>{el.textContent=el.dataset[lang]});langBtn.textContent=lang==='en'?'አማርኛ':'English';}
+langBtn.addEventListener('click',()=>setLang(lang==='en'?'am':'en'));
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('requestForm').addEventListener('submit',async e=>{
+ e.preventDefault();
+ const labels=lang==='en'?{name:'Name',contact:'Contact',service:'Service',details:'Details'}:{name:'ስም',contact:'ግንኙነት',service:'አገልግሎት',details:'ዝርዝር'};
+ const msg=`Fidel Docs — Service Request\n${labels.name}: ${document.getElementById('name').value}\n${labels.contact}: ${document.getElementById('email').value||'-'}\n${labels.service}: ${document.getElementById('service').value}\n${labels.details}: ${document.getElementById('details').value}`;
+ const status=document.getElementById('formStatus');
+ try{await navigator.clipboard.writeText(msg);status.textContent=lang==='en'?'Your message has been copied. Paste it into WhatsApp, Telegram or email to send it.':'መልዕክትዎ ተቅድቷል። ለመላክ በWhatsApp፣ Telegram ወይም ኢሜይል ውስጥ ይለጥፉት።';}
+ catch(err){status.textContent=lang==='en'?'Copy was blocked by your browser. Please select and copy the details manually.':'ብራውዘሩ ቅጂውን ከለከለ። እባክዎ ዝርዝሩን በእጅ ይቅዱ።';}
+});
+</script>
+</body></html>
